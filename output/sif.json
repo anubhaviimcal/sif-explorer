@@ -1,5 +1,5 @@
 {
- "asOf": "2026-10-31",
+ "asOf": "2026-11-30",
  "funds": [
   {
    "id": "SIF-102",
@@ -24,7 +24,7 @@
    "cat": "Hybrid Long-Short Fund",
    "launch": "2025-10-24",
    "isin": "INF754K30052",
-   "r1": 8.42
+   "r1": 9.45
   },
   {
    "id": "SIF-111",
@@ -73,7 +73,7 @@
    "cat": "Hybrid Long-Short Fund",
    "launch": "2025-10-29",
    "isin": "INF200K30015",
-   "r1": 2.46
+   "r1": 4.53
   },
   {
    "id": "SIF-136",
@@ -201,7 +201,8 @@
    "amc": "qsif SIF",
    "cat": "Equity Ex-Top 100 Long-Short Fund",
    "launch": "2025-11-13",
-   "isin": "INF966L30183"
+   "isin": "INF966L30183",
+   "r1": 14.93
   },
   {
    "id": "SIF-29",
@@ -218,7 +219,7 @@
    "cat": "Equity Long-Short Fund",
    "launch": "2025-10-08",
    "isin": "INF966L30027",
-   "r1": 6.23
+   "r1": 11.69
   },
   {
    "id": "SIF-40",
@@ -251,7 +252,7 @@
    "cat": "Hybrid Long-Short Fund",
    "launch": "2025-10-20",
    "isin": "INF966L30084",
-   "r1": 23.35
+   "r1": 28.35
   },
   {
    "id": "SIF-80",

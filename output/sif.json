@@ -188,6 +188,14 @@
    "isin": "INF903J30065"
   },
   {
+   "id": "SIF-192",
+   "name": "H-SIF Hybrid Long-Short Fund",
+   "amc": "H-SIF",
+   "cat": "Hybrid Long-Short Fund",
+   "launch": "2026-12-01",
+   "isin": "INF179K30045"
+  },
+  {
    "id": "SIF-21",
    "name": "Diviniti Equity Long Short Fund",
    "amc": "Diviniti SIF",

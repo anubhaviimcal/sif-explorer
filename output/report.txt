@@ -1,5 +1,5 @@
-Run date 2026-12-03, returns as of 2026-11-30
-36 Regular-plan Growth schemes, 244 history rows fetched, 0 new rows added to manual_fields.csv
+Run date 2026-12-05, returns as of 2026-11-30
+36 Regular-plan Growth schemes, 249 history rows fetched, 0 new rows added to manual_fields.csv
 
 WARNINGS
 36 schemes are missing expense ratio, exit load or fund manager in manual_fields.csv

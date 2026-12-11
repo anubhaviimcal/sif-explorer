@@ -196,6 +196,14 @@
    "isin": "INF179K30045"
   },
   {
+   "id": "SIF-197",
+   "name": "Infinity Equity Long-Short Fund",
+   "amc": "Infinity SIF",
+   "cat": "Equity Long-Short Fund",
+   "launch": "2026-12-10",
+   "isin": "INF174K30103"
+  },
+  {
    "id": "SIF-21",
    "name": "Diviniti Equity Long Short Fund",
    "amc": "Diviniti SIF",

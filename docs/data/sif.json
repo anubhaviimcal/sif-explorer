@@ -220,6 +220,14 @@
    "isin": "INF00XX30019"
   },
   {
+   "id": "SIF-211",
+   "name": "H-SIF Equity Ex-Top 100 Long-Short Fund",
+   "amc": "H-SIF",
+   "cat": "Equity Ex-Top 100 Long-Short Fund",
+   "launch": "2026-12-22",
+   "isin": "INF179K30102"
+  },
+  {
    "id": "SIF-25",
    "name": "qsif Equity Ex-Top 100 Long-Short Fund",
    "amc": "qsif SIF",

@@ -204,6 +204,14 @@
    "isin": "INF174K30103"
   },
   {
+   "id": "SIF-200",
+   "name": "MSIF Hybrid Long-Short Fund",
+   "amc": "MSIF",
+   "cat": "Hybrid Long-Short Fund",
+   "launch": "2026-12-21",
+   "isin": "INF174V30076"
+  },
+  {
    "id": "SIF-21",
    "name": "Diviniti Equity Long Short Fund",
    "amc": "Diviniti SIF",

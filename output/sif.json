@@ -59,6 +59,22 @@
    "isin": "INF754K30136"
   },
   {
+   "id": "SIF-124",
+   "name": "iSIF Active Asset Allocator Long-Short Fund",
+   "amc": "iSIF SIF",
+   "cat": "Active Asset Allocator Long-Short Fund",
+   "launch": "2026-06-08",
+   "isin": "INF109K30059"
+  },
+  {
+   "id": "SIF-126",
+   "name": "iSIF Equity Long-Short Fund",
+   "amc": "iSIF SIF",
+   "cat": "Equity Long-Short Fund",
+   "launch": "2026-06-08",
+   "isin": "INF109K30075"
+  },
+  {
    "id": "SIF-128",
    "name": "RedHex Hybrid Long-Short Fund",
    "amc": "RedHex SIF",
@@ -252,6 +268,22 @@
    "launch": "2025-10-08",
    "isin": "INF966L30027",
    "r1": 11.69
+  },
+  {
+   "id": "SIF-34",
+   "name": "iSIF Equity Ex-Top 100 Long-Short Fund",
+   "amc": "iSIF SIF",
+   "cat": "Equity Ex-Top 100 Long-Short Fund",
+   "launch": "2026-02-05",
+   "isin": "INF109K30034"
+  },
+  {
+   "id": "SIF-35",
+   "name": "iSIF Hybrid Long-Short Fund",
+   "amc": "iSIF SIF",
+   "cat": "Hybrid Long-Short Fund",
+   "launch": "2026-02-05",
+   "isin": "INF109K30018"
   },
   {
    "id": "SIF-40",

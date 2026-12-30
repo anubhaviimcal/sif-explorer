@@ -236,6 +236,14 @@
    "isin": "INF109K30091"
   },
   {
+   "id": "SIF-206",
+   "name": "Numa SIF Equity Long-Short Fund",
+   "amc": "Numa SIF",
+   "cat": "Equity Long-Short Fund",
+   "launch": "2026-12-30",
+   "isin": "INF32LY30023"
+  },
+  {
    "id": "SIF-21",
    "name": "Diviniti Equity Long Short Fund",
    "amc": "Diviniti SIF",
